@@ -6,13 +6,13 @@ It also serves as a frame of reference for others who may be interested in seein
 
 ## Tools
 
-[cc-session](https://github.com/rhuss/cc-session) - Fast CLI tool for finding and resuming Claude Code sessions.
-[beads_rust](https://github.com/Dicklesworthstone/beads_rust) - Agentic Agile project management
-[beads_viewer](https://github.com/Dicklesworthstone/beads_viewer) - Visualization tool for beads
-[GasTown](https://github.com/steveyegge/gastown) - Much larger agent orchestration for bigger projects
-[mcp_agent_mail](https://github.com/Dicklesworthstone/mcp_agent_mail) - Alternative multi-agent coordination
-[dcg](https://github.com/Dicklesworthstone/destructive_command_guard) - Block destructive actions
-[copilot-cli](https://github.com/features/copilot/cli) - CLI for GitHub Copilot
+| [cc-session](https://github.com/rhuss/cc-session) | Fast CLI tool for finding and resuming Claude Code sessions. |
+| [beads_rust](https://github.com/Dicklesworthstone/beads_rust) | Agentic Agile project management |
+| [beads_viewer](https://github.com/Dicklesworthstone/beads_viewer) | Visualization tool for beads |
+| [GasTown](https://github.com/steveyegge/gastown) | Much larger agent orchestration for bigger projects |
+| [mcp_agent_mail](https://github.com/Dicklesworthstone/mcp_agent_mail) | Alternative multi-agent coordination |
+| [dcg](https://github.com/Dicklesworthstone/destructive_command_guard) | Block destructive actions |
+| [copilot-cli](https://github.com/features/copilot/cli) | CLI for GitHub Copilot |
 
 ## Plugins
 
@@ -26,4 +26,4 @@ claude plugin install compound-engineering@every-marketplace
 
 ## Resources
 
-[Anthropic Training](https://anthropic.skilljar.com)
+- [Anthropic Training](https://anthropic.skilljar.com)
